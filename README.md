@@ -1,11 +1,11 @@
-### Hi all <img src="https://github.com/blackcater/blackcater/raw/main/images/Hi.gif" height="15"/>
+### Hi there <img src="https://github.com/blackcater/blackcater/raw/main/images/Hi.gif" height="15"/>
 
-My name is Aidar.
+I'm Aidar
 
-I'm studying Applied mathematics and computer science program.
+Polyglot Software Engineer / Applied Mathematics student based in Kazan.
 
-I currently live in Kazan, Russia.
+I enjoy solving complex technical problems regardless of the language—whether it's C# in production, Java for my thesis, or scripting in Python.
 
-At the moment, I'm well versed in the C# and Python programming languages, and in technologies for back-end development such as: SQL, HTML, Docker, PostgresSQL.
+🛠️ What's in my repos? A mix of my academic journey and side projects. It includes a fullstack thesis project (Java + React/React Native), some Python code, and my low-level experiments in C and fortran.
 
-I'm also very interested in the topic of compilers and interpreters. I'm actively studying how they work.
+I'm always eager to explore new technologies and have recently been diving into functional programming with Elixir (even if it hasn't made its way to a public repo just yet!).
